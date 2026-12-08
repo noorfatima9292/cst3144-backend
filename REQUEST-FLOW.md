@@ -20,8 +20,8 @@ The backend sends a JSON response to the frontend.
 
 When a customer submits a booking:
 
-1. The frontend sends customer and lesson details to the backend.
-2. The backend validates the booking information.
-3. The backend stores the order in MongoDB.
-4. The lesson spaces are updated.
+1. The frontend sends PUT requests to update the available spaces for the selected lessons.
+2. The backend updates the lesson records in MongoDB.
+3. The frontend sends a POST request containing the customer and lesson details.
+4. The backend validates the booking information and stores the order in MongoDB.
 5. The backend returns a response to the frontend.
