@@ -74,4 +74,7 @@ https://github.com/noorfatima9292/cst3144-backend
 
 ## Deployment
 
-The Render deployment URL will be added after deployment.
+The backend is deployed on Render.
+
+- Render service: https://cst3144-m01088037.onrender.com
+- Lessons API: https://cst3144-m01088037.onrender.com/lessons
